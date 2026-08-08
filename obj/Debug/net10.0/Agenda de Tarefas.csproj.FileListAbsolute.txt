@@ -1,0 +1,71 @@
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Agenda de Tarefas
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Agenda de Tarefas.deps.json
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Agenda de Tarefas.runtimeconfig.json
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Agenda de Tarefas.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Agenda de Tarefas.pdb
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.GeneratedMSBuildEditorConfig.editorconfig
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.AssemblyInfoInputs.cache
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.AssemblyInfo.cs
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.csproj.CoreCompileInputs.cache
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.dll
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/refint/Agenda de Tarefas.dll
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.pdb
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.genruntimeconfig.cache
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/ref/Agenda de Tarefas.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Azure.Core.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Azure.Identity.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Bcl.Cryptography.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Data.SqlClient.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Caching.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Caching.Memory.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Logging.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Options.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Extensions.Primitives.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Identity.Client.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/Microsoft.SqlServer.Server.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.ClientModel.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.Configuration.ConfigurationManager.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.Diagnostics.EventLog.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.Memory.Data.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.Security.Cryptography.Pkcs.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/System.Security.Cryptography.ProtectedData.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/cs/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/de/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/es/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/fr/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/it/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/ja/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/ko/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/pl/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/pt-BR/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/ru/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/tr/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/zh-Hans/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/zh-Hant/Microsoft.Data.SqlClient.resources.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.Messages.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Diagnostics.EventLog.dll
+/home/kayotest/Agenda de Tarefas/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda de Tarefas.csproj.AssemblyReference.cache
+/home/kayotest/Agenda de Tarefas/obj/Debug/net10.0/Agenda d.ABB99E55.Up2Date
